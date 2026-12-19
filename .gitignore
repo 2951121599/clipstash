@@ -1,0 +1,22 @@
+# Build & release artifacts
+build/
+dist/
+*.dmg
+*.sha256
+
+# macOS & editor clutter
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
